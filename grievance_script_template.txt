@@ -1,0 +1,30 @@
+======================================================================
+MUNICIPAL COMPLAINT STRUCTURE: GURUGRAM WATERLOGGING DEPLOYMENT
+======================================================================
+PURPOSE: Standardized data script for submission to MCG & GMDA portals.
+
+DIRECTIONS TO CITIZENS:
+Fill out the brackets below and paste this directly into the MCG official complaint portal
+(mcg.gov.in) or send it via the active monsoon WhatsApp cell (9821395354).
+
+======================================================================
+INCIDENT REPORT FILE
+======================================================================
+TO: Monsoon Management Cell (MMC) / Executive Engineer In-Charge
+
+SUBJECT: URGENT: Severe Waterlogging & Drainage Blockage at [Insert Location/Sector No.]
+
+1. LOCATION PARAMETERS:
+- Primary Sector / Colony Area: [e.g., Sector 15 / Golf Course Extension / Hero Honda Chowk]
+- Landmark Nearest to Gridlock: [e.g., Near Cyber City Gate 3 / Rajiv Chowk Underpass]
+- Jurisdiction (MCG or GMDA): [Verify via local property records]
+
+2. OPERATIONAL IMPACT MATRIX:
+- Inundation Depth Category: [Low - Below tire / Medium - Vehicle stall risk / High - Structural Entry]
+- Traffic/Commute Impact: [Blocked completely / Single-lane movement lagging]
+- Primary Root Cause Observed: [Choked stormwater pipe / Plastic dumping / Pump breakdown]
+
+3. FORMAL RESOLUTION CALL TO ACTION:
+Please dispatch a localized field crew with suction tankers / portable de-watering pumps to restore lane continuity and secure local traffic flow within the standard 2-hour monsoon emergency SLA.
+
+[ATTACH PHOTO OF THE AFFECTED CHRONIC FLOODING SPOT HERE]
